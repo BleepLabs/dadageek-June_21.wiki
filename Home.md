@@ -1,1 +1,34 @@
-Welcome to the dadageek-June_21 wiki!
+This is where all the code, notes, and other resources for the class will be posted.  
+After you get your kit you can install the Arduino IDE using [this guide](https://github.com/BleepLabs/dadageek-June_21/wiki/Arduino-software-first-steps) to get ready for first class. If you have any issues, don't worry. We'll go over it again on the 29th.   
+  
+Here's a tentative schedule for the class.  
+  
+**Class 1**  
+What is Arduino?  
+Hardware basics - Breadboards. Connecting a button and LED.  
+Code basics - Arduino syntax and functions. Logical statements.   
+  
+**2**   
+Analog in and out
+Serial communication
+More basic syntax
+Your first code
+    
+**3**  
+Addressable LEDs  
+Arrays  
+  
+**4**  
+Input devices - Touch, motion, light, magnets  
+  
+**5**
+Audio  
+  
+**6**
+Servos  
+  
+**7**   
+Putting it all together   
+
+**Class exhibition**
+Date TBA   
