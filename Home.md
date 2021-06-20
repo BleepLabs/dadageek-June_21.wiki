@@ -21,10 +21,10 @@ Arrays
 **4**  
 Input devices - Touch, motion, light, magnets  
   
-**5**
+**5**  
 Audio  
   
-**6**
+**6**  
 Servos  
   
 **7**   
