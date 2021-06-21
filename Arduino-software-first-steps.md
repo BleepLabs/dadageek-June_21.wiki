@@ -4,12 +4,12 @@
 Don’t use the win 10 app store version, just download the installer.  
 For OSX use "[OS software](https://www.pjrc.com/teensy/td_153/Teensyduino_MacOS_Catalina.zip)" and allow it to access your documents folder as described [here](https://www.pjrc.com/teensy/td_download.html#mac_documents_folder).  
 1. Install the Arduino IDE first, then Teensyduino.
-1. Plug the teensy up to your computer with a micro USB cable. The device has a tiny orange LED on the side opposite the USB jack that should blink when you plug it in. Your computer might also install some things which is fine.  
+1. Plug the teensy up to your computer with a micro USB cable. The device has a tiny orange LED on the side opposite the USB jack that will blink in a little rhythm when you plug it in. Your computer might also install some things which is fine.  
 1. In Arduino go to the tools menu. Under Board select “Teensy 3.21” Under port select whichever one says “Teensy 3.2” under “Teensy ports”. The port number on yours will be different and will change based on the USB port you're using. It will show also up differently on different systems.   
   
 1. In the Arduino program open File > Examples > 01.Basics > Blink   
 1. In the new widow that opened for "Blink" Go to sketch > Upload. The Arduino IDE will do some work then the Teensyduino window will pop up. It should automatically upload the code. If Arduino or the Teensyduino window says this didn’t happen, press the small white button on the Teensy.   
-Once uploaded it will continue blinking just like before but now you can change it!
+Once uploaded the light will blink differently from before and now you can change it!
   
 ![Teensyduino window](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/teensyduino%20window.jpg?raw=true)   
 The Teensyduino window   
