@@ -9,13 +9,13 @@ Hardware basics - Breadboards. Connecting buttons, LED, and potentiometers.
 Code basics - Arduino syntax and functions. Logical statements.   
   
 **2**   
-Serial communication
-More basic syntax
-Your first code
+Serial communication  
+More basic syntax  
+Your first code  
     
 **3**  
-Addressable LEDs  
-Arrays  
+Addressable LEDs   
+Arrays   
   
 **4**  
 Input devices - Touch, motion, light, magnets  
