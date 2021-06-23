@@ -5,11 +5,10 @@ Here's a tentative schedule for the class.
   
 **Class 1**  
 What is Arduino?  
-Hardware basics - Breadboards. Connecting a button and LED.  
+Hardware basics - Breadboards. Connecting buttons, LED, and potentiometers.  
 Code basics - Arduino syntax and functions. Logical statements.   
   
 **2**   
-Analog in and out
 Serial communication
 More basic syntax
 Your first code
