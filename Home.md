@@ -11,8 +11,7 @@ Code basics - Arduino syntax and functions. Logical statements.
 **2**   
 Serial communication  
 More basic syntax  
-Your first code  
-    
+      
 **3**  
 Addressable LEDs   
 Arrays   
