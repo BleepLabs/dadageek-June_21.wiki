@@ -3,7 +3,7 @@ After you get your kit you can install the Arduino IDE using [this guide](https:
   
 Here's a tentative schedule for the class.  
   
-**Class 1**  
+### Class 1   
 What is Arduino?  
 Hardware basics - Breadboards. Connecting buttons, LED, and potentiometers.  
 Code basics - Arduino syntax and functions. Logical statements.    
