@@ -6,7 +6,9 @@ Here's a tentative schedule for the class.
 **Class 1**  
 What is Arduino?  
 Hardware basics - Breadboards. Connecting buttons, LED, and potentiometers.  
-Code basics - Arduino syntax and functions. Logical statements.   
+Code basics - Arduino syntax and functions. Logical statements.    
+Code will be posted during class.   
+[Kit parts info](https://docs.google.com/spreadsheets/d/1A2AOKL70saUL-kVPnSgAOfNhUDTgwrV310fhHnmmw7o/edit?usp=sharing)  
   
 **2**   
 Serial communication  
