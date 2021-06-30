@@ -10,7 +10,7 @@ Hardware basics - Breadboards. Connecting buttons, LED, and potentiometers.
 Code basics - Arduino syntax and functions. Logical statements.    
 Code will be posted during class.   
 [Kit parts info](https://docs.google.com/spreadsheets/d/1A2AOKL70saUL-kVPnSgAOfNhUDTgwrV310fhHnmmw7o/edit?usp=sharing)  
-[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_1/)  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_1)  
   
 **2**   
 Serial communication  
