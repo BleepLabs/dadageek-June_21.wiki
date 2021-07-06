@@ -1,5 +1,8 @@
 ### Here’s how to get everything up and running so you can upload code to your Teensy:
 
+**Class 2 Update:** Teensyduino was just updated (1.54) so you won't have to use an older version of Arduino or Teensyduino now.   
+Don't worry about updating if everything working, though.  
+  
 1. Download and install the[ Arduino IDE](https://www.arduino.cc/en/Main/Software) (not the web editor) and[ teensyduino](https://www.pjrc.com/teensy/td_download.html). 
 Don’t use the win 10 app store version, just download the installer.  
 For OSX use "[OS software](https://www.pjrc.com/teensy/td_153/Teensyduino_MacOS_Catalina.zip)" and allow it to access your documents folder as described [here](https://www.pjrc.com/teensy/td_download.html#mac_documents_folder).  
