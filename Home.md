@@ -13,8 +13,9 @@ Code will be posted during class.
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_1)  
   
 **2**   
-Serial communication  
-More basic syntax  
+Same breadboard notes from last time  
+Analog Read and Write    
+More basic syntax    
       
 **3**  
 Addressable LEDs   
