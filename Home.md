@@ -14,7 +14,7 @@ Code will be posted during class.
   
 **2**   
 Same breadboard notes from last time  
-Analog Read and Write    
+Analog Read and Write. [PWM](https://www.arduino.cc/en/Tutorial/Foundations/PWM)      
 More basic syntax    
       
 **3**  
