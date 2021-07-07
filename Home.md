@@ -16,7 +16,11 @@ Code will be posted during class.
 Same breadboard notes from last time  
 Analog Read and Write. [PWM](https://www.arduino.cc/en/Tutorial/Foundations/PWM)      
 More basic syntax    
-[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_2)  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_2)   
+  
+1. Input devices - Touch, motion, light, magnets  
+2. Use the other pot to control brightness  
+3. Add a third pot and change another variable  
       
 **3**  
 Addressable LEDs   
