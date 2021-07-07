@@ -10,18 +10,25 @@ Hardware basics - Breadboards. Connecting buttons, LED, and potentiometers.
 Code basics - Arduino syntax and functions. Logical statements.    
 Code will be posted during class.   
 [Kit parts info](https://docs.google.com/spreadsheets/d/1A2AOKL70saUL-kVPnSgAOfNhUDTgwrV310fhHnmmw7o/edit?usp=sharing)  
-[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_1)  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_1) - Commented    
   
-**2**   
-Same breadboard notes from last time  
+***
+
+### 2   
+Same [breadboard notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class%201%20-%20Using%20the%20breadboard.pdf) from last time  
 Analog Read and Write. [PWM](https://www.arduino.cc/en/Tutorial/Foundations/PWM)      
 More basic syntax    
-[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_2)   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_2) - Commented   
   
+Prompts:   
 1. Add pot control to Class 1 - 1 first blink   
 2. Use the other pot to control brightness   
-3. Add a third pot and change another variable or add another LED or print the value   
-      
+3. Add a third pot and change another variable or add another LED or print the value    
+
+
+***
+
+          
 **3**  
 Addressable LEDs   
 Arrays   
