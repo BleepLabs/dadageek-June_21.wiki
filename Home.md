@@ -25,13 +25,16 @@ Prompts:
 2. Use the other pot to control brightness   
 3. Add a third pot and change another variable or add another LED or print the value    
 
-
 ***
 
           
-**3**  
+### 3  
+[Notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class%203%20-%20Addressable%20LEDs.pdf)   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_3)  
 Addressable LEDs   
 Arrays   
+   
+***
   
 **4**  
 Input devices - Touch, motion, light, magnets  
