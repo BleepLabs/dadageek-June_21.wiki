@@ -36,8 +36,14 @@ Arrays
    
 ***
   
-**4**  
+### 4  
+[Memory, variable types, and bits](https://github.com/BleepLabs/dadageek-June_21/wiki/Memory,-variable-types,-and-bits)    
+[Breadboard setup notes]()  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_4)  
 Input devices - Touch, motion, light, magnets  
+   
+***  
+  
   
 **5**  
 Audio  
