@@ -32,8 +32,8 @@ Every time you go up a bit you double the value you can hold.
 10 bits, 1024 values, 0-1023  
 12 bits, 4096 values, 0-4095  
 16 bits, 65536 values, 0-65535  
-32 bits, 4294967296 values, 0-4294967295 (~4 billion)  
-64 bits, 18446744073709551616 values, 0-18446744073709551615 (~18 quintillion about how many millimeters there are in 2 light years)  
+32 bits, 4294967296 values (~4 billion)  
+64 bits, 18446744073709551616 values (~18 quintillion, or about how many millimeters there are in 2 light years)  
 
 
 
