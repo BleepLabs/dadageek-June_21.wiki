@@ -38,7 +38,7 @@ Arrays
   
 ### 4  
 [Memory, variable types, and bits](https://github.com/BleepLabs/dadageek-June_21/wiki/Memory,-variable-types,-and-bits)    
-[Breadboard setup notes]()  
+[Breadboard setup notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class%204%20-%20Input%20devices.pdf)  
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_4)  
 Input devices - Touch, motion, light, magnets  
    
