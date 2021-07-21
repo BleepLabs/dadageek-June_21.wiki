@@ -46,13 +46,17 @@ Input devices - Touch, motion, light, magnets
   
   
 **5**  
-Audio  
+Review
   
 **6**  
-Servos  
+Audio   
+Servos   
   
 **7**   
 Putting it all together   
+
+**8**   
+?????   
 
 **Class exhibition**
 Date TBA   
