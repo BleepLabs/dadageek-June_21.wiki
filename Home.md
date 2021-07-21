@@ -1,7 +1,6 @@
-This is where all the code, notes, and other resources for the class will be posted.  
-After you get your kit you can install the Arduino IDE using [this guide](https://github.com/BleepLabs/dadageek-June_21/wiki/Arduino-software-first-steps) to get ready for first class. If you have any issues, don't worry. We'll go over it again on the 29th.   
-  
-Here's a tentative schedule for the class.  
+Teensy 3.2 pins:  
+![](https://raw.githubusercontent.com/BleepLabs/dadageek-June_21/main/Extras/teensy32_pins.png)
+
   
 ### Class 1   
 [Breadboard notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class%201%20-%20Using%20the%20breadboard.pdf)  
