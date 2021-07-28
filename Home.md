@@ -47,8 +47,8 @@ Input devices - Touch, motion, light, magnets
 **5**  
 Review  
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_5)    
-
-  
+[Pats and enclosures](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Parts-and-enclosures)   
+    
 **6**  
 Audio   
 Servos   
