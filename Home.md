@@ -62,6 +62,8 @@ Review
 Audio   
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_6)       
 [Breadboard notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class%206%20-%20Audio.pdf)  
+[Intro to Synthesis](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Into-to-Synthesis)  
+[Audio library and design tool](https://github.com/BleepLabs/dadageek-June_21/wiki/Audio-library-and-design-tool)  
     
 ***   
   
