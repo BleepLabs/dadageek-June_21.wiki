@@ -49,7 +49,7 @@ Review
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_5)    
 [Parts and enclosures](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Parts-and-enclosures)    
 [Powering your device](https://github.com/BleepLabs/Dadageek-August20/wiki/Powering-your-device)  
-[https://github.com/BleepLabs/Dadageek-August20/wiki/Addressable-LEDs-guide](https://github.com/BleepLabs/Dadageek-August20/wiki/Addressable-LEDs-guide)   
+[Addressable LED guide](https://github.com/BleepLabs/Dadageek-August20/wiki/Addressable-LEDs-guide)   
 [General resources for Arduino, synths, and more](https://github.com/BleepLabs/dadageek-Feb21/wiki/General-resources-for-Arduino,-synths,-and-more)    
 [SPI, i2c, and other serial communication methods
 ](https://github.com/BleepLabs/dadageek-Feb21/wiki/SPI,-i2c,-and-other-serial-communication-methods)   
