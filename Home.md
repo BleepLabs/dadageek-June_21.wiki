@@ -58,11 +58,15 @@ Review
     
 ***   
   
-**6**  
+### 6  
 Audio   
-Servos   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_6)       
+[Breadboard notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class%206%20-%20Audio.pdf)  
+    
+***   
   
 **7**   
+Servos
 Putting it all together   
 
 **8**   
