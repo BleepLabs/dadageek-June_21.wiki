@@ -67,10 +67,13 @@ Audio
     
 ***   
   
-**7**   
-More audio   
+### 7     
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_7)       
+[Breadboard notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class_7-Encoder.pdf)    
 Encoders  
-   
+More audio   
+
+***      
 
 **8**   
 Servos  
