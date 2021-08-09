@@ -68,12 +68,13 @@ Audio
 ***   
   
 **7**   
-More audio
-Servos
+More audio   
+Encoders  
    
 
 **8**   
+Servos  
 Putting it all together   
-  
+    
 **Class exhibition**
 Date TBA   
