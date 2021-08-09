@@ -80,4 +80,4 @@ Servos
 Putting it all together   
     
 **Class exhibition**
-Date TBA   
+August 28. More details to come.  
