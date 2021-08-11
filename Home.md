@@ -70,8 +70,23 @@ Audio
 ### 7     
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_7)       
 [Breadboard notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class_7-Encoder.pdf)    
-Encoders  
-More audio   
+Encoders    
+   
+Prompts  
+* Do something with A5 pot  
+* Control brightness of everything   
+* Shift hue of all LEDs   
+* Lfo? (Class 2)    
+  
+Done something with buttons   
+* Shift all colors left and right  
+  
+Add randomness   
+*  Change a variable to flicker   
+
+* 
+
+
 
 ***      
 
