@@ -90,7 +90,7 @@ Add randomness
 
 ***      
 
-**8**   
+### 8      
 [Servo breadboard notes](https://github.com/BleepLabs/dadageek-June_21/blob/main/Extras/Class%208%20-%20Servos.pdf)    
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_8)       
 Gates vs triggers  
