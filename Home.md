@@ -96,6 +96,8 @@ Add randomness
 Gates vs triggers  
 Putting it all together   
     
+***        
+  
   
 **Class exhibition**
 August 28. More details to come.  
