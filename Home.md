@@ -91,8 +91,11 @@ Add randomness
 ***      
 
 **8**   
-Servos  
+[Servo breadboard notes](https://github.com/BleepLabs/dadageek-June_21/raw/main/Extras/Class_8-Servos.pdf)    
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-June_21/tree/main/Class_Code/Class_8)       
+Gates vs triggers  
 Putting it all together   
     
+  
 **Class exhibition**
 August 28. More details to come.  
